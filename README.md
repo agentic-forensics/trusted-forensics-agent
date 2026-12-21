@@ -4,7 +4,7 @@ An open-source reference implementation of the **Delegation-Chain Forensic Profi
 integrity layer and the seven-question delegation-chain reconstruction over OpenTelemetry-shaped
 GenAI spans, demonstrated on a synthetic trace.
 
-The accompanying papers, *No Human at the Keyboard: Agentic AI and Cybercrime* and
+The accompanying papers, *No Human at the Keyboard: Agentic Cybercrime and the Forensic Frontier* and
 *Investigating Agentic Crime: A Forensic Model and Method*, are published on
 [Zenodo (DOI: 10.5281/zenodo.20582995)](https://doi.org/10.5281/zenodo.20582995).
 They are the authoritative specification of the model; this code expresses it in operational form
@@ -183,8 +183,9 @@ alongside your own authority, process and counsel, not in place of them.
 - **Integrity layer (A.2, A.6).** A hash chain over the canonicalised span stream, with a pluggable
   witness. A tamper is detected, localised, and verification fails closed. Integrity is a separate
   property from completeness.
-- **Five-plane projection (A.4).** Each span is projected to the plane(s) it furnishes: Brain, DNA,
-  Memory, Ears and Mouth, Hands.
+- **Five-plane projection (A.4).** Each span is projected to the plane(s) it furnishes:
+  Reasoning & Decisions, Identity & Configuration, Knowledge & Memory, Inputs & Outputs,
+  Actions & Effects.
 - **Delegation-chain graph (A.2, A.3).** Typed, evidence-backed edges. Parentage is technical
   correlation only; delegation and authority edges require identity, authorisation, approval or
   policy evidence. The agent-to-model edge is an invocation, not a decision.
